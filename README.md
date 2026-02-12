@@ -4,7 +4,7 @@
   <img src="https://i.postimg.cc/DzYbv9gB/github-dashboard-image.jpg" alt="Monika Aruldoss" width="100%">
 </div>
 
-<h1 align="center"> Hello World! <img src="https://raw.githubusercontent.com/MartinHeinz/MartinHeinz/master/wave.gif" width="30px"> </h1>
+<h1 align="center"> Hi! I am Monika Aruldoss<img src="https://raw.githubusercontent.com/MartinHeinz/MartinHeinz/master/wave.gif" width="30px"> </h1>
 
 <div align="center">Hi! I'm <strong>Monika Aruldoss</strong> 🌸<br>Welcome to my GitHub profile!</div>
 
