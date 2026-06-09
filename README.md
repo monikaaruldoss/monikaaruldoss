@@ -16,7 +16,7 @@
   <tr>
     <td width="70%">
       <ul>
-        <li>👩‍🎓 2nd Year BTech Student in <strong>Artificial Intelligence and Data Science</strong></li>
+        <li>👩‍🎓 Pre-Final Year BTech Student in <strong>Artificial Intelligence and Data Science</strong></li>
         <li>🏫 Studying at <strong>M Kumarasamy College of Engineering, Karur</strong></li>
         <li>🌿 Currently exploring Machine Learning, Frontend Development & UI/UX</li>
         <li>✨ Passionate about tech, design, and innovation</li>
