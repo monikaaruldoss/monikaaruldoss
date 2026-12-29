@@ -1,83 +1,35 @@
-<!-- GitHub Profile README for Monika Aruldoss -->
-
 <div align="center">
-  <img src="https://i.postimg.cc/DzYbv9gB/github-dashboard-image.jpg" alt="Monika Aruldoss" width="100%">
+
+<img src="assets/hero.svg" width="100%" alt="Monika Aruldoss, AI and Data Science undergraduate">
+
+<a href="https://www.linkedin.com/in/monika-aruldoss"><img src="https://img.shields.io/badge/LinkedIn-Let's_connect-a78bfa?style=for-the-badge&labelColor=0f0e1a" alt="LinkedIn"></a>
+<a href="https://github.com/MonikaAruldoss?tab=repositories"><img src="https://img.shields.io/badge/Projects-Explore-f472b6?style=for-the-badge&labelColor=0f0e1a" alt="Repositories"></a>
+
 </div>
 
-<h1 align="center"> Hi! I'm Monika Aruldoss<img src="https://raw.githubusercontent.com/MartinHeinz/MartinHeinz/master/wave.gif" width="30px"> </h1>
+### `01` Training log
 
-<div align="center">Hi! I'm <strong>Monika Aruldoss</strong> 🌸<br>Welcome to my GitHub profile!</div>
+<img src="assets/about.svg" width="100%" alt="BTech AI and Data Science, pre-final year, M Kumarasamy College of Engineering, Karur. Exploring Machine Learning, Frontend and UI/UX. Ask me about Python, HTML/CSS, GitHub and creative projects.">
 
----
+### `02` My pipeline
 
-<h2>✨ About Me</h2>
+<img src="assets/stack.svg" width="100%" alt="Figma, HTML, CSS, JavaScript, Python, Java, exploring Machine Learning">
 
-<table>
-  <tr>
-    <td width="70%">
-      <ul>
-        <li>👩‍🎓 Pre-Final Year BTech Student in <strong>Artificial Intelligence and Data Science</strong></li>
-        <li>🏫 Studying at <strong>M Kumarasamy College of Engineering, Karur</strong></li>
-        <li>🌿 Currently exploring Machine Learning, Frontend Development & UI/UX</li>
-        <li>✨ Passionate about tech, design, and innovation</li>
-        <li>💬 Ask me about: Python, HTML/CSS, GitHub, and creative projects</li>
-      </ul>
-    </td>
-    <td align="center">
-      <img width="200" src="https://raw.githubusercontent.com/MonikaAruldoss/MonikaAruldoss/main/assets/monika-cute-animation.gif" alt="Profile Pic"/>
-    </td>
-  </tr>
-</table>
+### `03` Live neural activity
 
-<h2>🛠️ Tools & Skills</h2>
+<img src="assets/pulse.svg" width="100%" alt="My GitHub contributions over the last year">
 
-<p>
-  <img width="32" src="https://raw.githubusercontent.com/rahulbanerjee26/githubAboutMeGenerator/main/icons/python.svg" alt="Python"/>
-  <img width="32" src="https://raw.githubusercontent.com/rahulbanerjee26/githubAboutMeGenerator/main/icons/html.svg" alt="HTML"/>
-  <img width="32" src="https://raw.githubusercontent.com/rahulbanerjee26/githubAboutMeGenerator/main/icons/css.svg" alt="CSS"/>
-  <img width="32" src="https://raw.githubusercontent.com/rahulbanerjee26/githubAboutMeGenerator/main/icons/javascript.svg" alt="JavaScript"/>
-  <img width="32" src="https://raw.githubusercontent.com/rahulbanerjee26/githubAboutMeGenerator/main/icons/java.svg" alt="Java"/>
-  <img width="32" src="https://raw.githubusercontent.com/rahulbanerjee26/githubAboutMeGenerator/main/icons/figma.svg" alt="Figma"/>
-</p>
+<details>
+<summary><b>▶ Open the model card (stats and streak)</b></summary>
+<br>
+<div align="center">
+<img src="https://github-readme-stats.vercel.app/api?username=MonikaAruldoss&theme=rose_pine&show_icons=true&hide_border=true" height="170" alt="GitHub stats">
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=MonikaAruldoss&layout=compact&theme=rose_pine&hide_border=true" height="170" alt="Top languages">
+<br>
+<img src="https://streak-stats.demolab.com?user=MonikaAruldoss&theme=rose_pine&hide_border=true" alt="GitHub streak">
+</div>
+</details>
 
-<h2>🌐 Connect with Me</h2>
-
-<p>
-  <a href="https://www.linkedin.com/in/monika-aruldoss" target="_blank">
-    <img width="32" src="https://raw.githubusercontent.com/rahulbanerjee26/githubAboutMeGenerator/main/icons/linked-in-alt.svg" alt="LinkedIn">
-  </a>
-  <a href="https://github.com/MonikaAruldoss" target="_blank">
-    <img width="32" src="https://raw.githubusercontent.com/rahulbanerjee26/githubAboutMeGenerator/main/icons/github.svg" alt="GitHub">
-  </a>
-</p>
-
-<h2>📊 GitHub Stats</h2>
-
-<table>
-  <tr>
-    <td>
-      <img height=200 align="center" src="https://github-readme-stats.vercel.app/api?username=MonikaAruldoss&theme=rose_pine&show_icons=true&hide_border=true" />
-    </td>
-    <td>
-      <img height="200" align="center" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MonikaAruldoss&layout=compact&langs_count=8&card_width=300&theme=rose_pine&hide_border=true" />
-    </td>
-  </tr>
-  <tr>
-    <td colspan="2" align="center">
-      <img src="https://streak-stats.demolab.com?user=MonikaAruldoss&theme=rose_pine&hide_border=true" alt="GitHub Streak">
-    </td>
-  </tr>
-</table>
-
-<h2 align="center">🔧 Activity Graph</h2>
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=MonikaAruldoss&theme=rose_pine&hide_border=true&area=true" alt="GitHub Activity Graph">
-</p>
-
-<p align="center">✨ Built with ❤️ by <a href="https://github.com/MonikaAruldoss">Monika Aruldoss</a></p>
-<p align="center">📅 Last updated on: <!-- date placeholder --></p>
-
-<h2 align="center">🏆 GitHub Trophies</h2>
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=MonikaAruldoss&theme=juicyfresh&no-frame=true&column=7&margin-w=15" alt="MonikaAruldoss" />
-</p>
+<div align="center">
+<sub><code>model.status = "still training"</code></sub>
+</div>
