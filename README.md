@@ -2,7 +2,7 @@
 
 <img src="assets/hero.svg" width="100%" alt="Monika Aruldoss, AI and Data Science undergraduate">
 
-<a href="https://www.linkedin.com/in/monika-aruldoss"><img src="https://img.shields.io/badge/LinkedIn-Let's_connect-a78bfa?style=for-the-badge&labelColor=0f0e1a" alt="LinkedIn"></a>
+<a href="https://www.linkedin.com/in/monika-aruldoss-401538306/"><img src="https://img.shields.io/badge/LinkedIn-Let's_connect-a78bfa?style=for-the-badge&labelColor=0f0e1a" alt="LinkedIn"></a>
 <a href="https://github.com/MonikaAruldoss?tab=repositories"><img src="https://img.shields.io/badge/Projects-Explore-f472b6?style=for-the-badge&labelColor=0f0e1a" alt="Repositories"></a>
 
 </div>
